@@ -1,15 +1,31 @@
 {
   "name": "ClassMates: школьный дневник",
   "short_name": "ClassMates",
-  "description": "Оценки, средний балл, домашка и учителя с фактами и шутками",
+  "description": "Оценки, домашка, расписание, конспекты и учителя, которым есть что сказать",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F5F3FB",
-  "theme_color": "#F5F3FB",
+  "background_color": "#122C70",
+  "theme_color": "#122C70",
   "icons": [
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
